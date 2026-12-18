@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+jupyter
+ipykernel
+nbconvert
+joblib
+requests
+python-dotenv
+openpyxl
