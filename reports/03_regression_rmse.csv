@@ -1,0 +1,4 @@
+Model,Test RMSE,Number of zero coefficients
+LinearRegression,53.85344583676592,0
+Ridge,55.47446204180109,0
+Lasso,52.897953506442185,3
