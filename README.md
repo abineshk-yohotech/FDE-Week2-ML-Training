@@ -1,20 +1,42 @@
-# FDE Week 2 - Machine Learning Training
+## Week 2 - Day 2 | Machine Learning
 
-## Week 2 - Day 1
+### Topics Practiced
 
-### Tasks Completed
-1. Train-validation-test split and overfitting.
-2. Cross-validation and data leakage.
-3. Linear, Ridge and Lasso regression.
-4. Binary and multiclass logistic regression.
+#### 1. Decision Tree
+- Gini and Entropy comparison
+- Hyperparameter tuning
+- Decision Tree visualization
+- Feature importance
 
-### Bonus Challenges
-- Target leakage in customer churn prediction.
-- Logistic regression threshold comparison.
+#### 2. Random Forest
+- Random Forest classification
+- Out-of-Bag score
+- Accuracy comparison
+- Feature importance visualization
 
-### Technologies
-Python, NumPy, Pandas, Matplotlib, Scikit-learn and Jupyter Notebook.
+#### 3. XGBoost
+- Learning rate comparison
+- Early stopping
+- Feature importance
 
-### Setup
-Install dependencies using pip install -r requirements.txt.
-Open and run the notebooks using the Python virtual environment.
+#### 4. K-Means Clustering
+- Elbow method
+- Silhouette score
+- Cluster visualization
+
+### Libraries Used
+
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- XGBoost
+
+### Datasets Used
+
+- Wine Dataset
+- Breast Cancer Dataset
+- Synthetic Blobs Dataset
+
+### Pending
+- Customer segmentation using K-Means

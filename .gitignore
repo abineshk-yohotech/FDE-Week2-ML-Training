@@ -1,8 +1,6 @@
-.env
 .venv/
-venv/
-.vscode/
 __pycache__/
 *.pyc
-*.log
 .ipynb_checkpoints/
+.env
+.vscode/
