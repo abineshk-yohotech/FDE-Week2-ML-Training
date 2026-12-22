@@ -1,0 +1,4 @@
+days_since_last_purchase,visits,total_spend,plan,predicted_churn
+5,25,4200.0,Plus,0
+172,2,,Basic,1
+35,14,2300.0,Trial,0

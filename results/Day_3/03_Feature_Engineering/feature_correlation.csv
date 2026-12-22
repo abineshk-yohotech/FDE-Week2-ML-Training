@@ -1,0 +1,7 @@
+feature,correlation
+days_since_last_purchase,0.6902300459871765
+log_spend,-0.06106255199361158
+signup_month,-0.04180667325886027
+spend_per_visit,-0.03830810847144593
+signup_year,-0.024540545612992765
+signup_weekday,-0.02078045654354124
