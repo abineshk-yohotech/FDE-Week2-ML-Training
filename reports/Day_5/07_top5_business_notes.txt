@@ -1,0 +1,5 @@
+cat__Contract_Month-to-month: Contract type reflects how easily customers may leave.
+cat__TechSupport_No: Support subscription may relate to service experience.
+cat__OnlineSecurity_No: Security subscription may reflect customer needs and engagement.
+cat__InternetService_Fiber optic: Internet service type may relate to experience or service needs.
+cat__Contract_Two year: Contract type reflects how easily customers may leave.
