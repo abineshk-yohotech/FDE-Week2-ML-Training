@@ -1,0 +1,2 @@
+Model,Threshold,Validation recall,Validation precision
+Logistic Regression,0.32297021608252713,0.85,0.09714285714285714
