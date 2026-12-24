@@ -1,0 +1,4 @@
+customerID,churn_probability,predicted_churn,prediction_label,decision_threshold
+DEMO-001,0.8588614,1,Yes,0.5702844262123108
+DEMO-002,0.06890885,0,No,0.5702844262123108
+DEMO-003,0.47945884,0,No,0.5702844262123108

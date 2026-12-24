@@ -1,6 +1,8 @@
-.venv/
+data/Telco-Customer-Churn.csv
+models/selection.joblib
 __pycache__/
-*.pyc
 .ipynb_checkpoints/
-.env
-.vscode/
+
+/data/Day_5/Telco-Customer-Churn.csv
+
+/models/Day_5/selection.joblib
